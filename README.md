@@ -17,9 +17,9 @@ What happens when two riders request the same driver at once? In RideShare, a si
 
 ### GitHub stats
 
-[![Five public projects and 18 commits. Three Java repositories and two Kotlin repositories. RideShare 10, Chat Application 4, RideShare Android 2, MyWishList 1, Student Management 1.](./stats.svg)](https://github.com/Thakur0023?tab=repositories)
+[![Public projects, commits by project and primary languages](./stats.svg)](https://github.com/Thakur0023?tab=repositories)
 
-<sub>Snapshot of default branches on December 25, 2026. Language counts use each project's primary language. The profile repository is excluded.</sub>
+<sub>Updated daily from public default branches. Language counts use each project’s primary language. The profile repository is excluded.</sub>
 
 ### More projects
 
