@@ -1,3 +1,5 @@
+![Ankit Thakur — a sports car and motorcycle overlooking the city at sunset](./banner.png)
+
 ## Hi, I'm Ankit 👋
 
 I build **Android apps in Kotlin** and **backend services in Java**. I like working on both sides of a feature, from the map a rider sees to the query that finds the nearest driver.
