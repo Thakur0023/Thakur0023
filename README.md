@@ -1,4 +1,4 @@
-![Ankit Thakur — a sports car and motorcycle overlooking the city at sunset](./banner.png)
+![Ankit Thakur | Android + Backend — an anime developer coding beside a phone showing a map pin](./banner.png)
 
 ## Hi, I'm Ankit 👋
 
@@ -20,4 +20,4 @@ More projects · [MyWishList](https://github.com/Thakur0023/MyWishList) · [Chat
 
 ---
 
-Off the keyboard, I love watching anime and talking about cars and bikes.
+After the last commit, it’s usually time for another episode of anime.
