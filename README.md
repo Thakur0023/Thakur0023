@@ -1,4 +1,4 @@
-![Ankit Thakur | Android + Backend — an anime developer coding beside a phone showing a map pin](./banner.png)
+![Ankit Thakur — a swordsman beneath a crimson moon, surrounded by crows](./banner.png)
 
 ## Hi, I'm Ankit 👋
 
