@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="246" viewBox="0 0 960 246" font-family="Arial,Helvetica,sans-serif" fill="#fff6f7"><defs><linearGradient id="red" x2="0.7" y2="1"><stop stop-color="#ff6372"/><stop offset="1" stop-color="#df092e"/></linearGradient><linearGradient id="bg" x2="1" y2="0.3"><stop stop-color="#210e16"/><stop offset=".65" stop-color="#0b0b12"/><stop offset="1" stop-color="#160b12"/></linearGradient></defs><rect x="1" y="1" width="958" height="244" rx="18" stroke="#61202f" fill="url(#bg)"/><path d="M446 25V221" stroke="#562030"/><g font-size="16" fill="#ff6376" font-weight="bold" letter-spacing="2"><text x="32" y="40">GITHUB  /  PUBLIC REPOS</text><text x="480" y="40">TOP 5 BY COMMITS</text></g>
-<g font-weight="bold" font-size="56"><text x="32" y="110">6</text><text x="232" y="110">19</text></g>
+<g font-weight="bold" font-size="56"><text x="32" y="110">6</text><text x="232" y="110">21</text></g>
 <g font-size="19" fill="#e4dadd"><text x="32" y="139">Public projects</text><text x="232" y="139">Total commits</text></g>
 
 <rect x="32.0" y="170" width="185.0" height="10" rx="5" fill="#ff304e"/>
@@ -22,17 +22,17 @@
 <rect x="196" y="-11" width="73.6" height="10" rx="5" fill="url(#red)"/>
 <text x="446" text-anchor="end" font-weight="bold">4</text></g>
 <g transform="translate(480,144)" font-size="18">
+<text>portfolio</text>
+<rect x="196" y="-11" width="184" height="10" rx="5" fill="#321823"/>
+<rect x="196" y="-11" width="55.2" height="10" rx="5" fill="url(#red)"/>
+<text x="446" text-anchor="end" font-weight="bold">3</text></g>
+<g transform="translate(480,178)" font-size="18">
 <text>RideShare Android</text>
 <rect x="196" y="-11" width="184" height="10" rx="5" fill="#321823"/>
 <rect x="196" y="-11" width="36.8" height="10" rx="5" fill="url(#red)"/>
 <text x="446" text-anchor="end" font-weight="bold">2</text></g>
-<g transform="translate(480,178)" font-size="18">
-<text>MyWishList</text>
-<rect x="196" y="-11" width="184" height="10" rx="5" fill="#321823"/>
-<rect x="196" y="-11" width="18.4" height="10" rx="5" fill="url(#red)"/>
-<text x="446" text-anchor="end" font-weight="bold">1</text></g>
 <g transform="translate(480,212)" font-size="18">
-<text>portfolio</text>
+<text>MyWishList</text>
 <rect x="196" y="-11" width="184" height="10" rx="5" fill="#321823"/>
 <rect x="196" y="-11" width="18.4" height="10" rx="5" fill="url(#red)"/>
 <text x="446" text-anchor="end" font-weight="bold">1</text></g>
